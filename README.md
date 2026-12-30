@@ -2,7 +2,13 @@
 
 Syncs an Obsidian vault with a SharePoint folder: alone across your devices, or together with colleagues. Notes are plain files and can be edited offline. Changes made at the same time are merged.
 
-> **Status: not yet used for real.** It has only run against a simulated Microsoft server and a simulated Obsidian, never against a real SharePoint or on a real iPhone. Use test notes and keep a backup.
+> **Status: early, in first real use** (version 1.1.1, December 2026). Keep a backup of your notes.
+>
+> - **Works on real Microsoft 365:** syncing from Windows with a SharePoint folder and with a company OneDrive, and sending changes from an iPad to both.
+> - **Not confirmed yet:** receiving changes on the iPad, and two people working in the same vault.
+> - **No test reported yet:** iPhone, macOS and Linux.
+>
+> The automated tests run against a simulated Microsoft server and a simulated Obsidian.
 
 ## Credits
 
@@ -52,7 +58,7 @@ A person reaches only what both the application and the person may open.
 
 ## Install
 
-Take `main.js`, `manifest.json` and `styles.css` from the [releases](https://github.com/zenpire-eu/shared-notes-sync/releases) or from `npm run build`, copy them to `.obsidian/plugins/shared-notes-sync/` in the vault, restart Obsidian and enable the plugin under Community plugins. On iPhone and iPad, the helper plugin BRAT should be able to install it from `zenpire-eu/shared-notes-sync`; this has not been tried yet.
+Take `main.js`, `manifest.json` and `styles.css` from the [releases](https://github.com/zenpire-eu/shared-notes-sync/releases) or from `npm run build`, copy them to `.obsidian/plugins/shared-notes-sync/` in the vault, restart Obsidian and enable the plugin under Community plugins. The helper plugin BRAT can also install it from `zenpire-eu/shared-notes-sync`. This worked on Windows and should work the same way on iPhone and iPad.
 
 In the plugin settings: Enterprise, enter tenant id and application id, sign in, then open or create the vault by its SharePoint address. Every vault has its own copy of the plugin, its own sign-in and its own target.
 
